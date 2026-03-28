@@ -1,0 +1,5 @@
+{
+  "project_name": "Neighborhood Health Check Pilot",
+  "owner_name": "Ava Chen",
+  "notes": "The pilot runs for two weekends and uses a pre-approved intake form.\n\nThe framework should update only the target fields while keeping the original document structure intact."
+}

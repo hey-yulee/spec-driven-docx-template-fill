@@ -1,0 +1,51 @@
+{
+  "template_source": "assets/template.docx",
+  "reference_source": "assets/reference.docx",
+  "output_naming": "filled-intake-{project_name}.docx",
+  "read_only_fields": [],
+  "fields": [
+    {
+      "key": "project_name",
+      "label": "Project Name",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["0A000011"],
+        "reference_para_ids": ["0A000011"]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "owner_name",
+      "label": "Owner",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["0A000021"],
+        "reference_para_ids": ["0A000021"]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["0A000031"],
+        "reference_para_ids": ["0A000131", "0A000132"],
+        "fallbacks": [
+          {
+            "locator_type": "text_anchor",
+            "text": "Notes",
+            "target": "after"
+          }
+        ]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    }
+  ]
+}

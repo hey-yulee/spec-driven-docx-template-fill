@@ -1,0 +1,189 @@
+{
+  "template_source": "assets/template.docx",
+  "reference_source": "assets/reference.docx",
+  "output_naming": "training-report-{student_name}-{student_id}.docx",
+  "read_only_fields": ["teacher_comment"],
+  "fields": [
+    {
+      "key": "experiment_name",
+      "label": "Experiment Name",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000011"],
+        "reference_para_ids": ["1A000011"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Experiment Name", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "course_name",
+      "label": "Course",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000021"],
+        "reference_para_ids": ["1A000021"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Course", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "experiment_date",
+      "label": "Date",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000031"],
+        "reference_para_ids": ["1A000031"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Date", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph",
+      "generator": "docx_template_fill.generators:today_iso"
+    },
+    {
+      "key": "group_members",
+      "label": "Group Members",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000081"],
+        "reference_para_ids": ["1A000081"]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "student_name",
+      "label": "Student Name",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000041"],
+        "reference_para_ids": ["1A000041"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Student Name", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "student_id",
+      "label": "Student ID",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000051"],
+        "reference_para_ids": ["1A000051"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Student ID", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "class_name",
+      "label": "Class",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000061"],
+        "reference_para_ids": ["1A000061"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Class", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "teacher",
+      "label": "Instructor",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A000071"],
+        "reference_para_ids": ["1A000071"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Instructor", "target": "next_paragraph"}]
+      },
+      "required": true,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "single_paragraph"
+    },
+    {
+      "key": "purpose",
+      "label": "Purpose",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000A1"],
+        "reference_para_ids": ["1A0001A1", "1A0001A2"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Purpose", "target": "after"}]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    },
+    {
+      "key": "location",
+      "label": "Location, Equipment, and Materials",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000B1"],
+        "reference_para_ids": ["1A0001B1", "1A0001B2", "1A0001B3"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Location, Equipment, and Materials", "target": "after"}]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    },
+    {
+      "key": "content",
+      "label": "Training Content",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000C1"],
+        "reference_para_ids": ["1A0001C1", "1A0001C2"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Training Content", "target": "after"}]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    },
+    {
+      "key": "summary",
+      "label": "Summary",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000D2"],
+        "reference_para_ids": ["1A0001D2", "1A0001D3"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Summary", "target": "after"}]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    },
+    {
+      "key": "self_evaluation",
+      "label": "Self Evaluation",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000E1"],
+        "reference_para_ids": ["1A0001E1", "1A0001E2", "1A0001E3"],
+        "fallbacks": [{"locator_type": "text_anchor", "text": "Self Evaluation", "target": "after"}]
+      },
+      "required": false,
+      "style_strategy": "clone_reference_paragraphs",
+      "multiline_mode": "paragraphs"
+    },
+    {
+      "key": "teacher_comment",
+      "label": "Instructor Comment",
+      "locator_type": "paraId",
+      "locator": {
+        "template_para_ids": ["1A0000F1"],
+        "reference_para_ids": ["1A0000F1"]
+      },
+      "required": false,
+      "style_strategy": "clone_target_paragraph",
+      "multiline_mode": "paragraphs"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_name": "Digital Vital Sign Observation",
+  "course_name": "Clinical Practice Design",
+  "experiment_date": "2026-03-28",
+  "group_members": "Mia Zhou, Leo Tang, Iris Shen",
+  "student_name": "Mia Zhou",
+  "student_id": "HV-2026-017",
+  "class_name": "Nursing Innovation Cohort 3",
+  "teacher": "Prof. Adrian Lin",
+  "purpose": "Understand how a school-issued template can be filled from user intent.\n\nPractice preserving layout, section structure, and paragraph rhythm while updating only the content.",
+  "location": "Location: Skills Simulation Lab 2\n\nEquipment: tablet monitor, pulse oximeter, digital thermometer, training checklist\n\nMaterials: scenario cards, observation sheet, feedback notes",
+  "content": "Principle: Students convert clinical observations into structured documentation without changing the form design.\n\nSteps: prepare equipment, observe indicators, log findings, compare results, and summarize key risks.",
+  "summary": "The exercise showed that template-based reporting can stay readable even when several fields are filled automatically.\n\nThe main challenge was keeping long text aligned with the reference style instead of forcing one generic paragraph format.",
+  "self_evaluation": "I completed the workflow carefully and checked each section against the expected structure.\n\nI still need to improve how I split long notes into clean paragraph groups.\n\nThis demo confirms that a school-style report can be automated without flattening the original layout."
+}
